@@ -47,16 +47,15 @@ nav ul li a {
 .subtitle {
     color: var(--fg);
     font-family: var(--font);
-    display: flex;
     justify-content: center;
     margin-top: -35px;
     font-style: italic;
+    display: flex;
 }
 
 .contact-container {
     border: var(--accent) solid 2px;
     border-radius: 8px;
-    margin: 10px;
     padding: 5px;
 }
 

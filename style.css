@@ -39,24 +39,21 @@ nav ul li a {
     color: var(--fg);
     font-family: var(--font);
     font-size: 750%;
-    display: flex;
     margin-top: 50px;
 }
 
 .subtitle {
     color: var(--fg);
     font-family: var(--font);
-    display: flex;
     margin-top: -130px;
     font-style: italic;
-    font-size: 200%;
+    font-size: 286%;
     text-decoration: none;
 }
 
 .subtitle-links {
     color: var(--fg);
     font-family: var(--font);
-    display: flex;
     margin-top: 0px;
     font-style: italic;
     text-decoration: none;
