@@ -1,19 +1,23 @@
 :root {
-    --font: monospace;
+    --font: inter;
+    --bg: #F0EEE4;
+    --fg: #243D4B;
+    --accent: #243D4B;
 }
 
 body {
-    background-color: black;
+    background-color: var(--bg);
 }
 
 nav {
-  background-color: #9d0505;
-  padding: 0;
+  background-color: var(--accent);
+  height: 30px;
   border-radius: 3px;
 }
 
 nav ul {
   list-style-type: none;
+  padding-top: 5px;
   padding-left: 3px;
   display: flex;
   flex-direction: row;
@@ -33,31 +37,32 @@ nav ul li a {
 
 
 .title {
-    color: white;
+    color: var(--fg);
     font-family: var(--font);
-    font-size: 35px;
-    font-style: italic;
-    text-decoration: underline;
+    font-size: 200%;
     justify-content: center;
     display: flex;
 }
 
 .subtitle {
-    color: white;
+    color: var(--fg);
     font-family: var(--font);
     display: flex;
     justify-content: center;
     margin-top: -35px;
+    font-style: italic;
 }
 
 .contact-container {
-    border: #9d0505 solid 2px;
+    border: var(--accent) solid 2px;
     border-radius: 8px;
     margin: 10px;
     padding: 5px;
 }
 
 .contact {
-    color: white;
+    color: var(--fg);
     font-family: var(--font);
+    text-align: center;
+    font-size: 100%;
 }
